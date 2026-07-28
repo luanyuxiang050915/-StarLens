@@ -1,0 +1,13 @@
+{
+  "name": "starlens",
+  "version": "1.0.0",
+  "description": "观辰 · StarLens — 服务器实时监控面板",
+  "scripts": {
+    "install:all": "cd server && npm install && cd ../client && npm install",
+    "dev:server": "cd server && npm run dev",
+    "dev:client": "cd client && npm run dev",
+    "build": "cd client && npm run build && node ../scripts/copy-build.js",
+    "start": "cd server && node index.js",
+    "deploy": "npm run install:all && npm run build && npm run start"
+  }
+}
